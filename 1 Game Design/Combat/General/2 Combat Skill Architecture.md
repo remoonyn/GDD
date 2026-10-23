@@ -47,7 +47,7 @@ Data Asset (в ассете храняться неизменные и общи�
 - Cooldown Effect Class
 - E_Skill_Weapon_Type (Sword, Bow etc.)
 - E_Skill_Type (Attack/Heal/Buff/Debaff/AoE)
-- E_Skill_Base_Damge_Type (Physical/Magical)
+- E_Skill_Base_Damage_Type (Physical/Magical)
 - E_Skill_Elemental_Damage_Type (None/Fire/Water/Cold/Lightning)
 - E_Skill_Status_Type (None, Bleed, Poison, Burn, Wet, Frozen, Electric)
 - E_Skill_Crowd_Control_Type (None, Stun, Weakness, Knockdown, и т.д.)
