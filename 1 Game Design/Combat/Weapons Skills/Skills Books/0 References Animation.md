@@ -15,7 +15,7 @@ https://www.youtube.com/watch?v=TzXCMxBmPeI
 
 Референсы:
 Stellar Blade 
-- Уклонение при парировании с телепортацией за спину
+- Уклонение при парировании с уходом за спину
 Blade & Soul
 Black Desert
 Lost Ark
