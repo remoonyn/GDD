@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "01b37e1edbd36825",
+        "id": "2f4aaeeb7c5aa21d",
         "type": "tabs",
         "children": [
           {
-            "id": "5bf52f029164b63a",
+            "id": "10d000ffd08ca8b4",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "7 Шахтер.md",
+                "file": "1 Game Design/Combat/General/Crowd Control.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,107 +28,10 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "7 Шахтер"
-            }
-          },
-          {
-            "id": "2d99fda621d1ba9e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "8 Охотник.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "8 Охотник"
-            }
-          },
-          {
-            "id": "3e04ced026c693bd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "8 Охотник.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "8 Охотник"
-            }
-          },
-          {
-            "id": "95c961fa867a938d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "4 Level Design/Introduction Level Design.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Introduction Level Design"
-            }
-          },
-          {
-            "id": "ba9a9b4e5e3f7f6a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "10 Фермер.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "10 Фермер"
+              "title": "Crowd Control"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -162,7 +65,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#Удары",
+                "query": "tag:#alchemy",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -206,7 +109,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "1 Game Design/Combat/Weapons Skills/Skills Books/1 Skills Book — Combat Gloves.md",
+                "file": "8 Охотник.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -225,7 +128,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "1 Game Design/Future/Building - Рабочие.md",
+                "file": "8 Охотник.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -254,8 +157,8 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "10 Фермер.md",
-                "followCursor": false,
+                "file": "1 Game Design/Combat/General/Crowd Control.md",
+                "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -281,35 +184,35 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "ba9a9b4e5e3f7f6a",
+  "active": "10d000ffd08ca8b4",
   "lastOpenFiles": [
-    "План MVP.md",
-    "1 Game Design/Professions/1 Professions/10 Farmer.md",
-    "9 Рыбак.md",
-    "1 Game Design/Professions/1 Professions/9 Fisherman.md",
-    "1 Game Design/Professions/1 Professions/6 Lumberjack.md",
-    "1 Game Design/Professions/1 Professions/11 Gatherer (под вопросом).md",
-    "1 Game Design/Professions/1 Professions/0 Introduction Professions.md",
-    "1 Game Design/Professions/1 Professions/8 Hunter.md",
-    "1 Game Design/Professions/Profession Skill Points.md",
-    "10 Фермер.md",
-    "1 Game Design/Professions/Life Skills Leagues.md",
-    "1 Game Design/Professions/Harvesting.md",
-    "1 Game Design/Professions/3 Profession Skill/1 Blacksmith.md",
-    "1 Game Design/Professions/3 Profession Skill/0 Ideas.md",
-    "1 Game Design/Professions/1 Professions/5 Cook.md",
-    "8 Охотник.md",
-    "Собиратель (под вопросом).md",
-    "1 Game Design/Professions/1 Professions/12 Breeder.md",
-    "1 Game Design/Professions/1 Professions/7 Miner.md",
+    "1 Game Design/Combat/General/Stability.md",
+    "1 Game Design/Combat/General/Crowd Control.md",
+    "1 Game Design/Combat/Attributes/Equipment — Preffics & Suffics.md",
+    "1 Game Design/Combat/Attributes/Equipment — Sets TBD.md",
+    "1 Game Design/Combat/Attributes/Equipment — Base Attributes.md",
+    "1 Game Design/Combat/General/Elemental Effect.md",
+    "1 Game Design/Combat/General/Skill Damage Type.md",
+    "1 Game Design/Combat/General/Player Roles.md",
     "1 Game Design/General/Gameplay.canvas",
+    "1 Game Design/General/Key Binding.md",
     "1 Game Design/General/Interaction.md",
-    "1 Game Design/General/Diminishing Returns.md",
-    "1 Game Design/Future/World - Paragon.md",
-    "1 Game Design/Future/World - Королевские ивенты.md",
-    "1 Game Design/Future/1 Introduction Future.md",
-    "1 Game Design/Future/Building - Престиж поместья.md",
-    "1 Game Design/Future/Combat - Добивания.md",
+    "1 Game Design/World/1 Intoduction World.md",
+    "1 Game Design/Combat/Weapons Skills/Skills Books/0 References Animation.md",
+    "1 Game Design/Combat/Weapons Skills/Skills Books/0 Activateable Skill Keys.md",
+    "1 Game Design/Combat/Weapons Skills/Skills Books/1 Skills Book — Combat Gloves.md",
+    "1 Game Design/Combat/Weapons/1 Combat Gloves.md",
+    "1 Game Design/Combat/Weapons/2 Magical Gloves.md",
+    "1 Game Design/Combat/General/2 Combat Skill Architecture.md",
+    "1 Game Design/Combat/General/Status Effect.md",
+    "1 Game Design/Combat/General/Elemental Reaction.md",
+    "1 Game Design/Combat/Attributes/1 Introduction Attributes.md",
+    "1 Game Design/Combat/Attributes/Attributes — List.md",
+    "1 Game Design/Combat/Attributes/Attributes — Profession.md",
+    "1 Game Design/Combat/General/Weapon Mastery.md",
+    "1 Game Design/Combat/General/Training Dummy.md",
+    "1 Game Design/Combat/Weapons/Weapon List.md",
+    "1 Game Design/Combat/Weapons Skills/Skills Books/2 Skills Book — Magical Gloves.md",
     "Без названия",
     "1 Game Design/Combat/Weapons/Weapon Types.canvas",
     "2 Technical Details/General/Data Base Tables.canvas",
