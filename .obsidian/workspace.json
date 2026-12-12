@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1 Game Design/Combat/General/Crowd Control.md",
+                "file": "8 Охотник.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Crowd Control"
+              "title": "8 Охотник"
             }
           }
         ]
@@ -157,7 +157,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1 Game Design/Combat/General/Crowd Control.md",
+                "file": "8 Охотник.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -186,8 +186,8 @@
   },
   "active": "10d000ffd08ca8b4",
   "lastOpenFiles": [
-    "1 Game Design/Combat/General/Stability.md",
     "1 Game Design/Combat/General/Crowd Control.md",
+    "1 Game Design/Combat/General/Stability.md",
     "1 Game Design/Combat/Attributes/Equipment — Preffics & Suffics.md",
     "1 Game Design/Combat/Attributes/Equipment — Sets TBD.md",
     "1 Game Design/Combat/Attributes/Equipment — Base Attributes.md",
