@@ -13,10 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "8 Охотник.md",
+                "file": "1 Game Design/Professions/1 Professions/10 Farmer.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -28,7 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "8 Охотник"
+              "title": "10 Farmer"
             }
           }
         ]
@@ -65,7 +67,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#alchemy",
+                "query": " ",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -93,7 +95,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 370.5
+    "width": 265.5
   },
   "right": {
     "id": "d2cc4c8981d3690e",
@@ -109,7 +111,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "8 Охотник.md",
+                "file": "10 Фермер.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -128,7 +130,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "8 Охотник.md",
+                "file": "10 Фермер.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -157,7 +159,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "8 Охотник.md",
+                "file": "1 Game Design/Professions/1 Professions/10 Farmer.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -186,33 +188,34 @@
   },
   "active": "10d000ffd08ca8b4",
   "lastOpenFiles": [
-    "1 Game Design/Combat/General/Crowd Control.md",
-    "1 Game Design/Combat/General/Stability.md",
-    "1 Game Design/Combat/Attributes/Equipment — Preffics & Suffics.md",
-    "1 Game Design/Combat/Attributes/Equipment — Sets TBD.md",
-    "1 Game Design/Combat/Attributes/Equipment — Base Attributes.md",
-    "1 Game Design/Combat/General/Elemental Effect.md",
-    "1 Game Design/Combat/General/Skill Damage Type.md",
-    "1 Game Design/Combat/General/Player Roles.md",
+    "1 Game Design/Professions/1 Professions/9 Fisherman.md",
+    "1 Game Design/Professions/1 Professions/10 Farmer.md",
+    "1 Game Design/Professions/1 Professions/11 Gatherer (Deprecated).md",
+    "1 Game Design/Professions/1 Professions/7 Miner.md",
+    "1 Game Design/Professions/1 Professions/6 Lumberjack.md",
+    "1 Game Design/Professions/1 Professions/3 Tinker.md",
+    "1 Game Design/Professions/1 Professions/4 Alchemist.md",
+    "1 Game Design/Professions/1 Professions/5 Cook.md",
+    "1 Game Design/Professions/1 Professions/8 Hunter.md",
+    "1 Game Design/Professions/1 Professions/2 Enchanter.md",
+    "1 Game Design/Professions/1 Professions/1 Blacksmith.md",
+    "1 Game Design/Professions/1 Professions/0 Introduction Professions.md",
     "1 Game Design/General/Gameplay.canvas",
-    "1 Game Design/General/Key Binding.md",
+    "1 Game Design/Future/World - Paragon.md",
+    "1 Game Design/Future/World - Королевские ивенты.md",
+    "1 Game Design/Future/World - Leauges.md",
+    "1 Game Design/Future/Inventory - Bags.md",
+    "1 Game Design/Future/Inventory - Прочность снаряжения.md",
+    "1 Game Design/Future/Inventory - Покраска одежды.md",
+    "1 Game Design/Future/Guild - Помощь вассалам.md",
+    "1 Game Design/Future/Guild - Лошадь гильдии.md",
+    "1 Game Design/Future/Economy - Навык торговля.md",
+    "1 Game Design/Future/Economy - Доходные дома.md",
+    "1 Game Design/Future/Combat - Добивания.md",
+    "1 Game Design/Future/Building - Престиж поместья.md",
     "1 Game Design/General/Interaction.md",
-    "1 Game Design/World/1 Intoduction World.md",
-    "1 Game Design/Combat/Weapons Skills/Skills Books/0 References Animation.md",
-    "1 Game Design/Combat/Weapons Skills/Skills Books/0 Activateable Skill Keys.md",
-    "1 Game Design/Combat/Weapons Skills/Skills Books/1 Skills Book — Combat Gloves.md",
-    "1 Game Design/Combat/Weapons/1 Combat Gloves.md",
-    "1 Game Design/Combat/Weapons/2 Magical Gloves.md",
-    "1 Game Design/Combat/General/2 Combat Skill Architecture.md",
-    "1 Game Design/Combat/General/Status Effect.md",
-    "1 Game Design/Combat/General/Elemental Reaction.md",
-    "1 Game Design/Combat/Attributes/1 Introduction Attributes.md",
-    "1 Game Design/Combat/Attributes/Attributes — List.md",
-    "1 Game Design/Combat/Attributes/Attributes — Profession.md",
-    "1 Game Design/Combat/General/Weapon Mastery.md",
-    "1 Game Design/Combat/General/Training Dummy.md",
-    "1 Game Design/Combat/Weapons/Weapon List.md",
-    "1 Game Design/Combat/Weapons Skills/Skills Books/2 Skills Book — Magical Gloves.md",
+    "1 Game Design/General/Key Binding.md",
+    "1 Game Design/General/Leagues",
     "Без названия",
     "1 Game Design/Combat/Weapons/Weapon Types.canvas",
     "2 Technical Details/General/Data Base Tables.canvas",
@@ -230,7 +233,6 @@
     "3 Art & Visual/VFX",
     "1 Game Design/Inventory/1 Introduction",
     "4 Level Design",
-    "3 Art & Visual/Art",
     "1 Game Design/PvE/Progression.canvas"
   ]
 }
